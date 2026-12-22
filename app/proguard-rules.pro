@@ -1,0 +1,6 @@
+-keep class net.zetetic.database.** { *; }
+-keep class com.tom_roush.pdfbox.filter.** { *; }
+-keep class com.tom_roush.pdfbox.pdmodel.font.** { *; }
+-dontwarn org.bouncycastle.**
+-dontwarn com.gemalto.jp2.**
+-dontwarn javax.imageio.**
